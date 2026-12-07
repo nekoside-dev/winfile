@@ -11,9 +11,6 @@
 
 #pragma once
 
-#ifndef _INC_WFEXTI
-#define _INC_WFEXTI
-
 //------------------ private stuff ---------------------------  /* ;Internal */
                                                                 /* ;Internal */
 typedef struct _EXTENSION {                                     /* ;Internal */
@@ -33,5 +30,3 @@ extern EXTENSION extensions[MAX_EXTENSIONS];                    /* ;Internal */
                                                                 /* ;Internal */
 LRESULT ExtensionMsgProc(UINT wMsg, WPARAM wParam, LPARAM lpSel);    /* ;Internal */
 VOID FreeExtensions(VOID);                                      /* ;Internal */
-
-#endif /* _INC_WFEXTI */

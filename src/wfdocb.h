@@ -11,8 +11,6 @@
 
 #pragma once
 
-#ifndef _WFDOCB_H
-#define _WFDOCB_H
 //
 // Doc prototypes; typdefs
 //
@@ -33,6 +31,3 @@ PDOCENUM DocOpenEnum(PPDOCBUCKET ppDocBucket);
 LPTSTR DocEnum(PDOCENUM pDocEnum, PDWORD pdwParm);
 VOID DocCloseEnum(PDOCENUM pDocEnum);
 #endif
-
-#endif // ndef _WFDOCB_H
-

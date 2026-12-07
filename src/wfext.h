@@ -11,9 +11,6 @@
 
 #pragma once
 
-#ifndef _INC_WFEXT
-#define _INC_WFEXT            /* #defined if wfext.h has been included */
-
 #ifdef __cplusplus            /* Assume C declaration for C++ */
 extern "C" {
 #endif  /* __cplusplus */
@@ -182,6 +179,3 @@ LONG WINAPI FMExtensionProc(HWND hwnd, WPARAM wEvent, LPARAM lParam);
 #ifdef __cplusplus
 }                  /* End of extern "C" { */
 #endif             /* __cplusplus */
-
-#endif             /* _INC_WFEXT */
-

@@ -11,8 +11,6 @@
 
 #pragma once
 
-#ifndef WFDROP_INC
-#define WFDROP_INC
 #include <ole2.h>
 
 // data object:
@@ -225,8 +223,6 @@ WF_IEnumFORMATETC *WF_IEnumFORMATETC_new (UINT, FORMATETC *);
 
 void RegisterDropWindow(HWND hwnd, WF_IDropTarget **ppDropTarget);
 void UnregisterDropWindow(HWND hwnd, IDropTarget *pDropTarget);
-#endif
-
 
 LPWSTR QuotedDropList(IDataObject *pDataObj);
 LPWSTR QuotedContentList(IDataObject *pDataObj);

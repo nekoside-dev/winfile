@@ -9,9 +9,6 @@
 
 #pragma once
 
-#ifndef _WFMEM_H
-#define _WFMEM_H
-
 typedef struct _XDTAHEAD* LPXDTAHEAD;
 typedef struct _XDTA* LPXDTA;
 typedef struct _XDTALINK* LPXDTALINK;
@@ -76,6 +73,3 @@ LPXDTA MemNext(LPXDTALINK* plpLink, LPXDTA lpxdta);
 #define MemLinkToHead(link) ((LPXDTAHEAD)((PBYTE)link+sizeof(XDTALINK)))
 
 #define pdtaNext(pdta) ((LPXDTA)((PBYTE)(pdta) + ((LPXDTA)pdta)->dwSize))
-
-
-#endif // ndef _WFMEM_H
