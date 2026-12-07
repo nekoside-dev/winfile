@@ -9,6 +9,8 @@
 
 **************************************************************************/
 
+#pragma once
+
 #ifndef WFDROP_INC
 #define WFDROP_INC
 #include <ole2.h>

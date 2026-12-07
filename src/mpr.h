@@ -9,6 +9,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #include <lmcons.h>
 #ifndef _MPR_H_INCLUDED
 #define _MPR_H_INCLUDED

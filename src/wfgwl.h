@@ -7,6 +7,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 typedef struct {
     HWND  hwnd;
     HWND  hwndLastFocus;

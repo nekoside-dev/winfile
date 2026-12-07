@@ -9,6 +9,8 @@
 
 **************************************************************************/
 
+#pragma once
+
 #define TOOLBAR
 #define NOCOMM
 #define WIN31

@@ -7,6 +7,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #ifndef NOATOM
 /* atom manager internals */
 #define ATOMSTRUC struct atomstruct

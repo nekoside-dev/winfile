@@ -11,6 +11,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #if !defined( _FMIFS_DEFN_ )
 
 #define _FMIFS_DEFN_

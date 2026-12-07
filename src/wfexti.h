@@ -9,6 +9,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #ifndef _INC_WFEXTI
 #define _INC_WFEXTI
 

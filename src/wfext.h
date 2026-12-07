@@ -9,6 +9,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #ifndef _INC_WFEXT
 #define _INC_WFEXT            /* #defined if wfext.h has been included */
 

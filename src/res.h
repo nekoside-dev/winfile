@@ -13,6 +13,8 @@
 // Japan markers:
 //
 
+#pragma once
+
 #define JAPANBEGIN
 #define JAPANEND
 #define KOREAJAPANBEGIN

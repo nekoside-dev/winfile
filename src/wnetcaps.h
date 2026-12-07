@@ -7,6 +7,8 @@
 
 ********************************************************************/
 
+#pragma once
+
 #ifndef _WNETCAPS_H
 #define _WNETCAPS_H
 
